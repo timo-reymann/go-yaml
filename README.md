@@ -1,5 +1,9 @@
 # YAML support for the Go language
 
+<p align="center">
+	<img width="300" src="./.github/images/logo.png">
+</p>
+
 > This is a fork of the [gopkg.in/yaml.v3](https://gopkg.in/yaml.v3) package.
 
 Introduction
